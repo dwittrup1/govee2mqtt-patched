@@ -1,3 +1,9 @@
+> **Unofficial patched copy** of [wez/govee2mqtt](https://github.com/wez/govee2mqtt) release `2026.03.25-ab9deb66`.
+> The only code change is the fix from pull requests
+> [#761](https://github.com/wez/govee2mqtt/pull/761) (dchadd427) and
+> [#764](https://github.com/wez/govee2mqtt/pull/764) (jamorenom): a null `msg` from
+> Govee no longer stops the bridge. Temporary, until the official release has it.
+
 # Govee to MQTT bridge for Home Assistant
 
 This repo provides a `govee` executable whose primary purpose is to act
